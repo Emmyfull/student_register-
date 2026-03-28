@@ -1,0 +1,85 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f4f8ff 0%, #d0e7ff 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  width: min(100%, 850px);
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+h1 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  text-align: center;
+  color: #1f497d;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.field {
+  flex: 1 1 220px;
+  min-width: 200px;
+}
+.field.fullwidth {
+  width: 100%;
+}
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+input,
+select {
+  width: 100%;
+  padding: 10px 11px;
+  border-radius: 7px;
+  border: 1px solid #cad4e9;
+  font-size: 16px;
+}
+input:focus,
+select:focus {
+  outline: 2px solid #6ea8ff;
+  border-color: #6ea8ff;
+}
+.radio-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.actions {
+  margin-top: 18px;
+  text-align: center;
+}
+button {
+  background: #1f497d;
+  color: #fff;
+  padding: 12px 28px;
+  border: 0;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background: #163a60;
+}
+.errors {
+  margin-top: 12px;
+  color: #a94442;
+}
+@media (max-width: 640px) {
+  .row {
+    flex-direction: column;
+  }
+}

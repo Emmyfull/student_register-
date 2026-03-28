@@ -1,0 +1,16 @@
+[
+    {
+        "first_name": "TEKEREZA",
+        "last_name": "Emmanuel",
+        "country": "USA",
+        "phone": "0787612605",
+        "email": "tekerezae@gmail.com",
+        "password": "$2y$10$.NbCjfoL7YYQ7OOdBWmeiOHuFRgFgfc.tE4aVmBrlttwafP2aCEDW",
+        "gender": "Male",
+        "age": "12",
+        "school": "University",
+        "department": "computer science",
+        "class": "year four",
+        "created_at": "2026-03-28 18:19:33"
+    }
+]
